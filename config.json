@@ -1,0 +1,31 @@
+{
+    "api": {
+        "base_url": "https://api.github.com",
+        "user_agent": "github-analytics-pipeline",
+        "contributors_per_repo":50
+        
+
+    },
+    "repositories":[
+        
+        {"owner": "pandas-dev", "repo": "pandas", "label": "Pandas"},
+        {"owner": "apache", "repo": "airflow", "label": "Airflow"},
+        {"owner": "dbt-labs", "repo": "dbt-core", "label": "dbt"},
+        {"owner": "apache", "repo": "spark", "label": "Spark"},
+        {"owner": "databricks", "repo": "mlflow", "label": "MLflow"},
+        {"owner": "python", "repo": "cpython", "label": "Python"}
+    ],
+
+    "incremental": {
+        "last_run": null,
+        "enabled": true
+    },
+    "output": {
+        "filepath": "data/github_stats.csv"
+    },
+    "logging": {
+        "filepath": "logs/github_log.json"
+    }
+}
+        
+        

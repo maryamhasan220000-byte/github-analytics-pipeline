@@ -1,0 +1,11 @@
+2026-07-08 21:55:01 | ERROR    | storage              | Storage failed, rolling back entire transcation:'owner' is an invalid keyword argument for Repo
+2026-07-08 21:56:27 | ERROR    | storage              | Storage failed, rolling back entire transcation:'repo_name' is an invalid keyword argument for Repo
+2026-07-08 21:57:11 | ERROR    | storage              | Storage failed, rolling back entire transcation:'language' is an invalid keyword argument for Repo
+2026-07-08 21:57:36 | INFO     | storage              | Saved 1 repos,0 contributors0 commit-activity weeks
+2026-07-08 22:00:09 | INFO     | storage              | Saved 1 repos,2 contributors2 commit-activity weeks
+2026-07-09 13:17:12 | ERROR    | transformer          |  Repo test has unparseable date:not_real_dar=te 
+2026-07-09 13:19:52 | ERROR    | transformer          |  Repo test has unparseable date:not_real_dar=te 
+2026-07-09 13:59:09 | WARNING  | transformer          | repoPandas is missing forks_count. Defaulting it to none
+2026-07-09 13:59:09 | ERROR    | transformer          | Repo'Pandas' missing critical fields.id=None, name=pandas, owner=pandas-dev, Skipping
+2026-07-09 13:59:09 | WARNING  | transformer          | repoPandas is missing forks_count. Defaulting it to none
+2026-07-09 13:59:09 | WARNING  | transformer          | repoPandas cant detect language. Defaulting it to none
